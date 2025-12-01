@@ -1,26 +1,139 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0d0f16;
+  color: #e6e6e6;
+}
+
+/* Navbar */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 50px;
+  border-bottom: 1px solid #1b2130;
+  background: #11131c;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo h2 {
+  color: #00e5ff;
+}
+
+.location,
+.search {
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #1b2130;
+  border: 1px solid #242c3f;
+  color: #e6e6e6;
+}
+
+.search {
+  width: 350px;
+}
+
+.header-right {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.login {
+  background: #00ff8c;
+  border: 0;
+  padding: 9px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Navigation */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 50px;
+  background: #11131c;
+  border-bottom: 1px solid #1b2130;
+}
+
+.navbar a {
+  color: #a7b4cc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.categories-btn {
+  padding: 10px 16px;
+  background: #00e5ff;
+  color: #000;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px 60px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.tag {
+  background: #7a5cff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.price {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 22px;
+  font-size: 20px;
+}
+
+.btn-shop {
+  padding: 12px 22px;
+  background: #00ff8c;
+  border: 0;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-img {
+  width: 420px;
+}
+
+/* Promo Banner */
+.promo {
+  margin: 40px 60px;
+  display: flex;
+  align-items: center;
+  padding: 26px;
+  background: #131722;
+  border-radius: 10px;
+  gap: 20px;
 }
